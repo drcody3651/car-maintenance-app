@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "drcody-web"
+  },
+  "targets": {
+    "drcody-web": {
+      "hosting": {
+        "car-maintenance": [
+          "car-maintenance-drcody"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
